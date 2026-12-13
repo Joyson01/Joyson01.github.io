@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b100e">
+  <meta name="theme-color" content="#090a12">
   <title>Joyson Vadlya · Cybersecurity & Software</title>
   <meta name="description" content="Joyson Vadlya is a Computer Engineering student focused on cybersecurity and software development. Explore his projects, experience, and education.">
   <link rel="canonical" href="https://joyson01.me/">
@@ -11,13 +11,13 @@
   <meta property="og:url" content="https://joyson01.me/">
   <meta property="og:title" content="Joyson Vadlya · Cybersecurity & Software">
   <meta property="og:description" content="Computer Engineering student building software and learning how to secure it.">
-  <meta property="og:image" content="https://joyson01.me/assets/atted-del-dashboard.jpg">
-  <meta property="og:image:alt" content="Attendance overview in the AttedDEL dashboard">
+  <meta property="og:image" content="https://joyson01.me/assets/sams.png">
+  <meta property="og:image:alt" content="SAMS faculty dashboard">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/cat-logo.png" type="image/png" sizes="96x96">
   <script src="theme.js?v=4"></script>
-  <script src="motion.js?v=3" defer></script>
-  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="motion.js?v=5" defer></script>
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,31 +42,15 @@
   <main id="main">
     <section class="hero container" aria-labelledby="intro-title">
       <div class="hero-copy">
-        <img class="hero-mark" src="assets/cat-logo.png" width="96" height="96" alt="">
-        <p class="eyebrow hero-kicker"><span aria-hidden="true">&gt;_</span> Computer engineering · Cybersecurity</p>
-        <h1 id="intro-title">Joyson Vadlya</h1>
-        <p class="hero-role">I build software and study how to secure it.</p>
-        <p class="hero-description">I’m a computer engineering student working with Python and Linux, from classroom attendance software to voice-controlled desktop tools.</p>
+        <p class="status">Open to internships</p>
+        <h1 id="intro-title">Joyson<br> Vadlya<span>.</span></h1>
+        <p class="hero-description">I study computer engineering and cybersecurity. I’ve worked on smart glasses, classroom software and a virtual electronics lab.</p>
         <div class="hero-links">
-          <a class="button button-primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
-          <a class="button button-ghost" href="https://github.com/Joyson01">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://github.com/Joyson01"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.11 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.38.81 1.11.81 2.24v3.3c0 .32.22.69.83.58A12 12 0 0 0 12 .5"/></svg>GitHub</a>
         </div>
       </div>
-      <aside class="terminal" aria-labelledby="terminal-title">
-        <div class="terminal-bar">
-          <span aria-hidden="true" class="terminal-lights"></span>
-          <p id="terminal-title">joyson@portfolio</p>
-        </div>
-        <div class="terminal-body">
-          <p class="terminal-command"><span aria-hidden="true">$</span> <span class="typed-command">cat focus.txt</span></p>
-          <dl>
-            <div><dt>Security</dt><dd>Web security and networking</dd></div>
-            <div><dt>Build</dt><dd>Python tools and web apps</dd></div>
-            <div><dt>Environment</dt><dd>Linux</dd></div>
-          </dl>
-          <a href="#about">Technical background <span class="arrow" aria-hidden="true">↓</span></a>
-        </div>
-      </aside>
+      <div class="art"><div class="orbit" aria-hidden="true"><i></i></div><canvas aria-hidden="true"></canvas><button hidden class="pause" aria-label="Pause animation">Ⅱ</button></div>
     </section>
 
     <section class="project-section" id="projects" aria-labelledby="projects-title">
@@ -76,25 +60,54 @@
           <a class="text-link" href="https://github.com/Joyson01?tab=repositories">All repositories <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card" id="atted-del">
+        <div class="finder" hidden><input type="search" placeholder="Search by project or technology" aria-label="Search projects" aria-controls="gallery archive"><output aria-live="polite"></output></div>
+        <div class="project-grid" id="gallery">
+          <article class="project-card" id="spectacles">
             <div class="project-info">
-              <p class="eyebrow project-category">Full-stack application</p>
-              <h3>AttedDEL</h3>
-              <p class="project-description">Faculty can review a class roster, correct individual records, and export attendance reports. A separate photo tool locates faces without recording attendance.</p>
-              <ul class="tags" aria-label="Technologies"><li>React</li><li>FastAPI</li><li>OpenCV</li></ul>
-              <a class="report-link" href="assets/atted-del-reports.webp">See the reporting screen ↗</a>
-              <a class="text-link project-link" href="https://github.com/Joyson01/SAMS">View source <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for AttedDEL</span></a>
+              <p class="eyebrow project-category">AR wearable · Team capstone, 2025</p>
+              <h3>Spectacular Spectacles</h3>
+              <p class="project-description">For our diploma project, we built smart glasses that capture text from the wearer’s surroundings, read it with OCR and translate it in real time.</p>
+              <ul class="tags"><li>Computer vision</li><li>OCR</li><li>Embedded systems</li></ul>
+              <a class="text-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7460873422114500609/" aria-label="Read the project post for Spectacular Spectacles">Read the project post ↗</a>
             </div>
-            <div class="project-art hero-visual">
-              <a class="preview-link" href="assets/atted-del-dashboard.jpg">
-                <img src="assets/atted-del-dashboard.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="AttedDEL dashboard with attendance totals and class schedules">
-                <span class="preview-label">Enlarge screenshot <span aria-hidden="true">↗</span></span>
-              </a>
-            </div>
+            <div class="project-art"><a class="preview-link" href="assets/spectacles.png"><img src="assets/spectacles.png" alt="Concept render of AR glasses with an optical text scanner"><span class="preview-label">Concept render ↗</span></a></div>
           </article>
-
-          <article class="project-card">
+          <article class="project-card" id="sams">
+            <div class="project-info">
+              <p class="eyebrow project-category">Smart Attendance Management System</p>
+              <h3>SAMS</h3>
+              <p class="project-description">Our team built a classroom attendance system where teachers review face recognition results, correct records and manage timetables. Students can check their own attendance.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>OpenCV</li></ul>
+              <a class="text-link" href="https://github.com/Joyson01/SAMS" aria-label="View source for SAMS">View source ↗</a> <a class="text-link" href="https://sams.joyson01.me/login">Open SAMS ↗</a>
+            </div>
+            <div class="project-art"><a class="preview-link" href="assets/sams.png"><img loading="eager" src="assets/sams.png" alt="SAMS faculty dashboard with timetable and pending tasks" width="1440" height="900"><span class="preview-label">Enlarge screenshot ↗</span><img class="phone" src="assets/phone.png" alt=""></a></div>
+          </article>
+          <article class="project-card" id="prism">
+            <div class="project-info">
+              <p class="eyebrow project-category">Network security · Research prototype</p>
+              <h3>PRISM</h3>
+              <p class="project-description">Predictive Risk Intelligence for Security Monitoring explores how a model can use recent network traffic to forecast possible threats. The prototype maps predictions to MITRE ATT&amp;CK tactics.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li><li>Transformers</li></ul>
+              <a class="text-link" href="https://github.com/Pok8TheCoder/PRISM" aria-label="Explore the repository for PRISM">View source ↗</a> <a class="preview-link plot-link" href="assets/forecast.png"><img src="assets/forecast.png" alt="PRISM model forecast compared with recorded activity"><span class="plot-label">Forecast plot ↗</span></a>
+            </div>
+            <div class="project-art"><svg class="diagram" viewBox="0 0 540 300" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M40 218H500M40 150H500M40 82H500M267 45V245" opacity=".25" stroke-dasharray="5 6"/>
+<path d="M267 148L322 97L378 121L430 42L498 62V189L430 156L378 205L322 157Z" fill="#9180ff" opacity=".18"/>
+<path d="M40 194L81 178L122 202L162 112L204 177L239 159L267 148" stroke="#6be1ff" stroke-width="4"/>
+<path d="M267 148L322 127L378 163L430 99L498 125" stroke-width="4" stroke-dasharray="8 6"/>
+<circle cx="267" cy="148" r="7" fill="white"/>
+<g fill="currentColor" stroke="none" font-size="15"><text x="40" y="264">Network activity</text><text x="320" y="264">Possible future states</text></g></svg></div>
+          </article>
+          <article class="project-card" id="circuitpal">
+            <div class="project-info">
+              <p class="eyebrow project-category">Electronics simulator</p>
+              <h3>Circuitpal</h3>
+              <p class="project-description">I worked on a simulator where beginners can wire a virtual breadboard, program a microcontroller and see how a circuit responds before building it in hardware.</p>
+              <ul class="tags"><li>Circuit simulation</li><li>3D breadboard</li></ul>
+              <a class="text-link" href="https://circuitpal.com/" aria-label="Try Circuitpal for Circuitpal">Try Circuitpal ↗</a>
+            </div>
+            <div class="project-art"><a class="preview-link" href="assets/circuit.png"><img loading="eager" src="assets/circuit.png" alt="Circuitpal virtual breadboard with a microcontroller and LCD" width="1400" height="800"><span class="preview-label">Enlarge screenshot ↗</span></a></div>
+          </article>
+          <article class="project-card" id="maruti">
             <div class="project-info">
               <p class="eyebrow project-category">Desktop automation</p>
               <h3>MARUTI</h3>
@@ -104,13 +117,13 @@
             </div>
             <div class="project-art">
               <a class="preview-link" href="assets/maruti-desktop.webp">
-                <img src="assets/maruti-desktop.webp" width="940" height="600" loading="lazy" decoding="async" alt="MARUTI desktop window with a bilingual welcome message, command suggestions, and text input">
+                <img src="assets/maruti-desktop.webp" width="940" height="600" loading="eager" decoding="async" alt="MARUTI desktop window with a bilingual welcome message, command suggestions, and text input">
                 <span class="preview-label">Enlarge screenshot <span aria-hidden="true">↗</span></span>
               </a>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" id="puzzle">
             <div class="project-info">
               <p class="eyebrow project-category">Multiplayer web game</p>
               <h3>99 Idea Puzzle</h3>
@@ -120,19 +133,38 @@
             </div>
             <div class="project-art project-art-board">
               <a class="preview-link" href="assets/99-idea-puzzle.webp">
-                <img src="assets/99-idea-puzzle.webp" width="500" height="500" loading="lazy" decoding="async" alt="Solo puzzle board with red, blue, and orange pieces and their matching targets">
+                <img src="assets/99-idea-puzzle.webp" width="500" height="500" loading="eager" decoding="async" alt="Solo puzzle board with red, blue, and orange pieces and their matching targets">
                 <span class="preview-label">Enlarge screenshot <span aria-hidden="true">↗</span></span>
               </a>
             </div>
           </article>
+          <article class="project-card" id="scheduler">
+            <div class="project-info">
+              <p class="eyebrow project-category">Operating systems</p>
+              <h3>Greedy Round Robin Scheduler</h3>
+              <p class="project-description">Compare three ways of allocating CPU time and see how each changes waiting time, turnaround time and context switches.</p>
+              <ul class="tags"><li>Python</li><li>Streamlit</li></ul>
+              <a class="text-link" href="https://github.com/Joyson01/GreedyRRScheduler" aria-label="View source for Greedy Round Robin Scheduler">View source ↗</a>
+            </div>
+            <div class="project-art"><svg class="diagram" viewBox="0 0 540 330" role="img" aria-label="Illustrative CPU scheduling timelines for three different time allocation strategies" fill="none" stroke="currentColor" stroke-width="2"><rect x="70" y="60" width="60" height="40" rx="6" fill="#89e1ff" stroke="none"/><rect x="138" y="60" width="60" height="40" rx="6" fill="#ab9cff" stroke="none"/><rect x="206" y="60" width="60" height="40" rx="6" fill="#e6a5ff" stroke="none"/><rect x="274" y="60" width="60" height="40" rx="6" fill="#89e1ff" stroke="none"/><rect x="342" y="60" width="60" height="40" rx="6" fill="#ab9cff" stroke="none"/><rect x="410" y="60" width="60" height="40" rx="6" fill="#e6a5ff" stroke="none"/><rect x="70" y="130" width="120" height="40" rx="6" fill="#89e1ff" stroke="none"/><rect x="198" y="130" width="60" height="40" rx="6" fill="#ab9cff" stroke="none"/><rect x="266" y="130" width="90" height="40" rx="6" fill="#e6a5ff" stroke="none"/><rect x="364" y="130" width="90" height="40" rx="6" fill="#89e1ff" stroke="none"/><rect x="70" y="200" width="90" height="40" rx="6" fill="#89e1ff" stroke="none"/><rect x="168" y="200" width="150" height="40" rx="6" fill="#ab9cff" stroke="none"/><rect x="326" y="200" width="120" height="40" rx="6" fill="#e6a5ff" stroke="none"/><g fill="#e9e6ff" stroke="none" font-family="Inter,sans-serif" font-size="15"><text x="70" y="44">Fixed time slices</text><text x="70" y="119">Greedy optimization</text><text x="70" y="189">Predicted time slices</text><text x="70" y="284" fill="#aaa6cd">Illustrative CPU timeline →</text></g></svg></div>
+          </article>
         </div>
-      </div>
+<div id="archive"><h3>More projects</h3><div class="catalog"><article class="catalog-item"><a class="preview-link thumb" href="assets/meow.jpg"><img src="assets/meow.jpg" loading="lazy" alt="Enlarge Meowtify preview"></a><h4>Meowtify</h4><p>Web and Python desktop music players with playlists and local playback.</p><div><a class="text-link" aria-label="Meowtify source" href="https://github.com/Joyson01/Music-Player-In-Python">Source ↗</a></div></article>
+<article class="catalog-item"><a class="preview-link thumb" href="assets/CAKE-SHOP.png"><img src="assets/CAKE-SHOP.png" loading="lazy" alt="Enlarge Cruffins preview"></a><h4>Cruffins</h4><p>Bakery storefront with a product showcase, built in HTML and CSS.</p><div><a class="text-link" aria-label="Cruffins source" href="https://github.com/Joyson01/CAKE-SHOP">Source ↗</a><a class="text-link" aria-label="Open Cruffins" href="https://joyson01.me/CAKE-SHOP/">Open ↗</a></div></article>
+<article class="catalog-item"><a class="preview-link thumb" href="assets/Raffa.png"><img src="assets/Raffa.png" loading="lazy" alt="Enlarge Raffa preview"></a><h4>Raffa</h4><p>Company landing page with a Swiper image carousel.</p><div><a class="text-link" aria-label="Raffa source" href="https://github.com/Joyson01/Raffa">Source ↗</a><a class="text-link" aria-label="Open Raffa" href="https://joyson01.me/Raffa/">Open ↗</a></div></article>
+<article class="catalog-item"><h4>NetFlex</h4><p>Web streaming interface and a Python desktop player built with VLC.</p><div><a class="text-link" aria-label="NetFlex source" href="https://github.com/Joyson01/Netflicks-Video-Player-">Source ↗</a><a class="text-link" aria-label="Open NetFlex" href="https://netflix.joyson01.me/">Open ↗</a></div></article>
+<article class="catalog-item"><h4>Invoice PDF to Excel</h4><p>Local OCR, invoice review and Excel exports for logistics teams.</p><div><a class="text-link" aria-label="Invoice PDF to Excel source" href="https://github.com/Joyson01/Invoice-to-Excel">Source ↗</a></div></article>
+<article class="catalog-item"><h4>News classification</h4><p>A Python experiment in text classification with TF-IDF and scikit-learn.</p><div><a class="text-link" aria-label="News classification source" href="https://github.com/Joyson01/Fake-News-Detection">Source ↗</a></div></article>
+<article class="catalog-item"><h4>LinkedIn Lead Scanner</h4><p>Chrome extension for matching keywords in posts and exporting results.</p><div><a class="text-link" aria-label="LinkedIn Lead Scanner source" href="https://github.com/Joyson01/linkedin-lead-scanner">Source ↗</a></div></article>
+<article class="catalog-item"><h4>Portfolio</h4><p>This website, built with HTML, CSS, JavaScript and Canvas.</p><div><a class="text-link" aria-label="Portfolio source" href="https://github.com/Joyson01/Joyson01.github.io">Source ↗</a><a class="text-link" aria-label="Open Portfolio" href="https://joyson01.me/">Open ↗</a></div></article>
+<article class="catalog-item"><h4>GitHub profile</h4><p>My illustrated project guide and developer profile.</p><div><a class="text-link" aria-label="GitHub profile source" href="https://github.com/Joyson01/Joyson01">Source ↗</a><a class="text-link" aria-label="Open GitHub profile" href="https://github.com/Joyson01">Open ↗</a></div></article>
+</div></div>      </div>
     </section>
 
     <section class="about-section container" id="about" aria-labelledby="about-title">
       <div class="about-copy">
         <h2 id="about-title">About me</h2>
-        <p>I’m a B.Tech Computer Engineering student at St. John College of Engineering and Management. I’m working toward a career in cybersecurity, with a focus on security analysis and vulnerability assessment.</p>
+        <p>I’m Joyson Austin Vadlya, a B.Tech Computer Engineering student at St. John College of Engineering and Management. I’m working toward a career in cybersecurity, with a focus on security analysis and vulnerability assessment.</p>
         <p>I learn by building software, working through networking exercises, and testing systems in authorized lab environments.</p>
         <p class="eyebrow location"><span class="location-dot" aria-hidden="true"></span>Mira Bhayandar, Maharashtra, India</p>
       </div>
@@ -140,7 +172,7 @@
         <h3>Technical focus</h3>
         <dl>
           <div><dt>Security</dt><dd>Networking, web application security, vulnerability assessment</dd></div>
-          <div><dt>Development</dt><dd>Python, JavaScript, React, FastAPI</dd></div>
+          <div><dt>Development</dt><dd>Python, JavaScript, TypeScript, React, FastAPI</dd></div>
           <div><dt>Systems &amp; data</dt><dd>Ubuntu, Kali Linux, SQL, Pandas, Excel, Power BI</dd></div>
         </dl>
       </div>
@@ -151,38 +183,50 @@
         <h2 id="experience-title">Experience &amp; education</h2>
         <div class="experience-grid">
           <div>
-            <h3 class="eyebrow column-title">Experience</h3>
+            <h3 class="column-title"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18v14H3zM8 7V4h8v3M3 12q9 4 18 0M12 12v4"/></svg>Internships</h3>
+            <article class="timeline-entry">
+              <p class="eyebrow entry-date">May 2026 · 1 month</p>
+              <h4>Vision Technology Intern</h4>
+              <p class="organization">WISERLI</p>
+              <p class="entry-description">Helped deploy YOLOvX to identify and locate objects in images.</p>
+            </article>
             <article class="timeline-entry">
               <p class="eyebrow entry-date">Jun – Jul 2024</p>
               <h4>Data Analytics Intern</h4>
               <p class="organization">LivetechINDIA · Mumbai</p>
-              <p class="entry-description">Cleaned, analyzed, and visualized structured data using Python, Pandas, NumPy, Matplotlib, SQL, Excel, and Power BI.</p>
+              <p class="entry-description">Cleaned and analyzed data with Python and SQL, then visualized the results in Matplotlib and Power BI.</p>
             </article>
 
-            <h3 class="eyebrow column-title recognition-title">Recognition</h3>
-            <ul class="recognition-list">
-              <li><strong>Second Prize</strong><span>Project Exhibition 2025</span></li>
-              <li><strong>Python Ninja Achievement</strong><span>Excellence in Data Analytics Internship</span></li>
-            </ul>
           </div>
           <div>
-            <h3 class="eyebrow column-title">Education</h3>
+            <h3 class="column-title"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>Education</h3>
             <article class="timeline-entry">
-              <p class="eyebrow entry-date">2025 – 2028 (expected)</p>
+              <p class="eyebrow entry-date">Aug 2025 – Jun 2028 (expected)</p>
               <h4>B.Tech, Computer Engineering</h4>
               <p class="organization">St. John College of Engineering and Management</p>
             </article>
             <article class="timeline-entry">
-              <p class="eyebrow entry-date">2022 – 2025</p>
+              <p class="eyebrow entry-date">Oct 2022 – Jul 2025</p>
               <h4>Diploma, Computer Engineering</h4>
               <p class="organization">Pravin Patil College of Diploma Engineering &amp; Technology</p>
             </article>
             <article class="timeline-entry">
-              <p class="eyebrow entry-date">2022</p>
+              <p class="eyebrow entry-date">Mar 2022</p>
               <h4>Secondary School Certificate</h4>
               <p class="organization">Royal English High School</p>
             </article>
           </div>
+        </div>
+        <div class="honors">
+          <div class="honor-heading">
+            <h3 class="column-title">Recognition</h3>
+            <a class="text-link" href="https://www.linkedin.com/in/joyson-vadlya/details/honors/">Honors on LinkedIn ↗</a>
+          </div>
+          <ul class="recognition-list">
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2q0 5 5 5m11-7h4v2q0 5-5 5m-5 3v6m-5 0h10"/></svg><strong>Second Prize</strong><span>Project Exhibition 2025</span></li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2q0 5 5 5m11-7h4v2q0 5-5 5m-5 3v6m-5 0h10"/></svg><strong>First Prize · LAN Gaming</strong><span>Junior VYRO Tech Fest · Aug 2024</span></li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2q0 5 5 5m11-7h4v2q0 5-5 5m-5 3v6m-5 0h10"/></svg><strong>Python Ninja Achievement</strong><span>LivetechINDIA · Data analytics</span></li>
+            </ul>
         </div>
       </div>
     </section>
